@@ -240,7 +240,7 @@
       <div class="sub">맥미니 CPU 채굴 타당성 분석과 시세 추적을 한 장에 정리한 개인용 대시보드.</div>
     </div>
     <div class="meta-chip-row">
-      <span class="chip accent">DATA AS OF 2026-10-07</span>
+      <span class="chip accent">DATA AS OF 2026-12-06</span>
       <span class="chip">취미 · 비영리 목적</span>
     </div>
   </header>
@@ -250,23 +250,23 @@
     <div class="stat-row">
       <div class="stat-tile">
         <div class="label">XMR / KRW</div>
-        <div class="value tnum">₩743,837</div>
-        <div class="delta up">▲ 2.60% · 24H</div>
+        <div class="value tnum">₩330,242</div>
+        <div class="delta down">▼ 9.24% · 24H</div>
       </div>
       <div class="stat-tile">
         <div class="label">XMR / USD</div>
-        <div class="value tnum">$553.71</div>
-        <div class="delta up">▲ 28.09% · YTD 2026</div>
+        <div class="value tnum">$250.66</div>
+        <div class="delta down">▼ 42.0% · YTD 2026</div>
       </div>
       <div class="stat-tile">
         <div class="label">네트워크 해시레이트</div>
-        <div class="value tnum">6.3 <small>GH/s</small></div>
+        <div class="value tnum">6.1 <small>GH/s</small></div>
         <div class="delta flat">RandomX · 전체 네트워크</div>
       </div>
       <div class="stat-tile">
-        <div class="label">일일 총수익 (현재 운영 중 · 10코어 무제한)</div>
-        <div class="value tnum" style="color:var(--accent-ink)">~₩206</div>
-        <div class="delta flat">4,120 H/s 실측(실제 풀 연결) · 전기비 제외 · 0.6% 풀수수료 반영</div>
+        <div class="label">일일 총수익 (61일 실측 평균 · 10코어 무제한)</div>
+        <div class="value tnum" style="color:var(--accent-ink)">~₩71</div>
+        <div class="delta flat">풀 적립액 ÷ 운영일수 실측 · 평균 3,820 H/s · 전기비 제외 · 현 시세 기준</div>
       </div>
     </div>
   </section>
@@ -276,16 +276,16 @@
 
     <section class="card" style="margin-bottom:0;">
       <h3>시세 흐름 · 월별 스냅샷</h3>
-      <div class="card-sub">2024-01 ~ 2026-10, USD · 실선 = 월별 실측치, 점선 = 2개월 이상 공백(보간) 구간</div>
+      <div class="card-sub">2024-01 ~ 2026-12, USD · 실선 = 월별 실측치, 점선 = 2개월 이상 공백(보간) 구간</div>
 
-      <svg class="chart-svg" viewBox="0 0 640 280" role="img" aria-label="모네로 월별 가격: 2024년 1월 169.52달러에서 2026년 1월 794.68달러로 급등 후 10월 553.71달러로 하락">
+      <svg class="chart-svg" viewBox="0 0 676 280" role="img" aria-label="모네로 월별 가격: 2024년 1월 169.52달러에서 2026년 1월 794.68달러로 급등 후 11월 599달러, 12월 6일 250.55달러로 급락">
         <!-- y gridlines -->
         <g stroke="#D9DFD8" stroke-width="1">
-          <line x1="56" y1="30"  x2="616" y2="30"/>
-          <line x1="56" y1="81"  x2="616" y2="81"/>
-          <line x1="56" y1="132" x2="616" y2="132"/>
-          <line x1="56" y1="183" x2="616" y2="183"/>
-          <line x1="56" y1="238" x2="616" y2="238"/>
+          <line x1="56" y1="30"  x2="656" y2="30"/>
+          <line x1="56" y1="81"  x2="656" y2="81"/>
+          <line x1="56" y1="132" x2="656" y2="132"/>
+          <line x1="56" y1="183" x2="656" y2="183"/>
+          <line x1="56" y1="238" x2="656" y2="238"/>
         </g>
         <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#8A928C">
           <text x="50" y="34" text-anchor="end">$800</text>
@@ -323,7 +323,7 @@
           <text x="565.1" y="253" text-anchor="middle">26Q3</text>
           <text x="616"   y="253" text-anchor="middle">26Q4</text>
         </g>
-        <line x1="56" y1="238" x2="616" y2="238" stroke="#C2CAC0" stroke-width="1.2"/>
+        <line x1="56" y1="238" x2="656" y2="238" stroke="#C2CAC0" stroke-width="1.2"/>
 
         <!-- segments: solid where samples <=2mo apart, dashed where sparse -->
         <g fill="none" stroke="#E8590C" stroke-width="2.25" stroke-linecap="round">
@@ -339,6 +339,8 @@
           <line x1="446.3" y1="131.8" x2="463.3" y2="43.5"/>
           <line x1="463.3" y1="43.5"  x2="480.2" y2="154.8"/>
           <line x1="480.2" y1="154.8" x2="616.0" y2="102.5" stroke-dasharray="5 4"/>
+          <line x1="616.0" y1="102.5" x2="633.0" y2="82.2"/>
+          <line x1="633.0" y1="82.2"  x2="652.7" y2="172.9"/>
         </g>
 
         <!-- minor points (hover for exact value) -->
@@ -351,6 +353,8 @@
           <circle cx="225.7" cy="199.1" r="3"><title>2024-11 · $159.10</title></circle>
           <circle cx="310.5" cy="154.8" r="3"><title>2025-04 급등 · $340</title></circle>
           <circle cx="480.2" cy="154.8" r="3"><title>2026-02 · $340</title></circle>
+          <circle cx="616.0" cy="102.5" r="3"><title>2026-10 · $553.71</title></circle>
+          <circle cx="633.0" cy="82.2"  r="3"><title>2026-11-01 · $599.13</title></circle>
         </g>
 
         <!-- headline points (direct-labeled) -->
@@ -358,13 +362,13 @@
           <circle cx="242.7" cy="190.6" r="5"><title>2024-12 종가 · $193.60</title></circle>
           <circle cx="446.3" cy="131.8" r="5"><title>2025-12 종가 · $434.08</title></circle>
           <circle cx="463.3" cy="43.5"  r="5.5" stroke="#171A18" stroke-width="1.4"><title>2026-01 사상 최고 · $794.68</title></circle>
-          <circle cx="616.0" cy="102.5" r="5.5" stroke="#171A18" stroke-width="1.4"><title>2026-10 현재 · $553.71</title></circle>
+          <circle cx="652.7" cy="172.9" r="5.5" stroke="#171A18" stroke-width="1.4"><title>2026-12-06 현재 · $250.55</title></circle>
         </g>
         <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#171A18" font-weight="600">
           <text x="242.7" y="207" text-anchor="middle">$193.60</text>
           <text x="446.3" y="148" text-anchor="middle">$434.08</text>
           <text x="463.3" y="33"  text-anchor="start" dx="6">$794.68</text>
-          <text x="616.0" y="88"  text-anchor="end">$553.71</text>
+          <text x="652.7" y="194" text-anchor="end">$250.55</text>
         </g>
       </svg>
       <div class="chart-legend"><span><span class="sw"></span>XMR/USD 월별 스냅샷(점=실측)</span></div>
@@ -440,31 +444,37 @@
   <!-- ===== LIVE STATUS SNAPSHOT ===== -->
   <section class="card">
     <h3>실시간 채굴 현황 스냅샷</h3>
-    <div class="card-sub">SupportXMR 풀 공개 API + 로컬 상태 점검 기준 — <b>2026-10-07 16:26 KST</b> 캡처(실시간 갱신 아님, 수동 갱신). 지갑 주소는 보안상 이 페이지에 표시하지 않습니다.</div>
+    <div class="card-sub">SupportXMR 풀 공개 API + 로컬 상태 점검 기준 — <b>2026-12-06 09:15 KST</b> 캡처(실시간 갱신 아님, 수동 갱신). 지갑 주소는 보안상 이 페이지에 표시하지 않습니다.</div>
     <div class="stat-row" style="margin-top:4px;">
       <div class="stat-tile">
         <div class="label">해시레이트</div>
-        <div class="value tnum">3,375 <small>H/s</small></div>
-        <div class="delta flat">풀 서버 기준 보고값 · 측정마다 변동</div>
+        <div class="value tnum">~4,050 <small>H/s</small></div>
+        <div class="delta flat">10스레드 단독 · 61일 평균 3,820 H/s</div>
       </div>
       <div class="stat-tile">
         <div class="label">미지급 적립금</div>
-        <div class="value tnum">0.00038 <small>XMR</small></div>
-        <div class="delta flat">≈ ₩283.7 · PPLNS라 계단식 증가</div>
+        <div class="value tnum">0.01326 <small>XMR</small></div>
+        <div class="delta flat">≈ ₩4,379 · 출금 기준 0.1 XMR의 13.3%</div>
       </div>
       <div class="stat-tile">
         <div class="label">지급 완료 / 지갑 잔액</div>
         <div class="value tnum">0 <small>XMR</small></div>
-        <div class="delta flat">아직 출금 기준(0.1 XMR) 미달 — 정상</div>
+        <div class="delta flat">0.1 XMR 도달 예상 2027-12말 ~ 2028-01</div>
       </div>
       <div class="stat-tile">
         <div class="label">프로세스 · CPU 열압력</div>
         <div class="value tnum" style="color:var(--good);font-size:19px;">가동 중 · Nominal</div>
-        <div class="delta flat">무중단 가동 1일 15시간+</div>
+        <div class="delta flat">무중단 61일 · CPU 전력 14.3W 실측</div>
       </div>
     </div>
     <div class="table-foot-note">
-      이 스냅샷과 동일한 내용이 매일 09:03·15:05·21:06(KST)에 카카오톡·이메일로 자동 발송되도록 예약돼 있습니다. <b>단, 2026-10-07에 실제로 확인해보니 세션이 한 번 끊겼다 재시작되는 동안 이 예약이 조용히 멈췄던 적이 있습니다</b>(채굴 자체는 영향 없이 계속 가동됨 — 프로세스가 launchd가 아닌 완전히 독립된 상태라 세션과 무관하게 살아있었습니다). 알림 예약은 재등록했지만, 세션이 끊기면 다시 멈출 수 있는 구조적 한계가 있어 알림이 안 오면 수동으로 재등록이 필요합니다.
+      <b>61일 운영 결산 (2026-10-06 ~ 12-06)</b><br>
+      · <b>누적 적립 0.01326 XMR</b> = 하루 평균 약 0.000216 XMR(≈₩71). 공식 계산 예상치의 약 78% — 평균 해시레이트가 측정치보다 낮았고 PPLNS 운 편차가 있었습니다.<br>
+      · <b>중복 실행 발견·정리</b>: 10/16부터 50일간 2스레드 채굴기(자동 재시작 등록)가 10스레드 채굴기와 동시에 돌며 코어를 나눠 쓰고 있었습니다. 12/06 2스레드를 내리자 10스레드가 약 3,500 → 4,050 H/s로 올라 합계 약 5% 증가. 같은 지갑이라 그동안의 수익은 이미 합산돼 있습니다.<br>
+      · <b>전기비 첫 실측</b>: CPU 14.3W(powermetrics, CPU 패키지만) → 하루 0.34kWh ≈ ₩47(1단계) / ₩84(2단계) / ₩120(3단계). 하루 수익 ₩71과 비교하면 1단계에서만 소폭 흑자이고, 실제 콘센트 전력은 이보다 큽니다.<br>
+      · <b>출금 기준</b>: SupportXMR가 허용하는 최소값이 0.1 XMR이라(API 확인) 더 낮출 수 없고, 다른 풀로 옮기면 적립금이 묶입니다 → <b>0.1 XMR까지 계속 채굴하기로 결정</b>(2026-12-06).<br>
+      · <b>시세 급락</b>: 11/01 $599 → 12/06 $250. KuCoin(11/30)·MEXC(11월) 상장폐지 등 거래소 이탈이 이어지는 중입니다.<br>
+      · 이전 세션에서 예약했던 카카오톡·이메일 정기 리포트는 세션 종료와 함께 멈췄고, 1시간 주기 상태 감시 스크립트는 세션과 무관하게 계속 돌고 있습니다. 10스레드 채굴기는 자동 재시작이 없어 재부팅 시 수동으로 다시 켜야 합니다.
     </div>
   </section>
 
@@ -585,7 +595,7 @@
   <!-- ===== LONG-TERM SIMULATION ===== -->
   <section class="card">
     <h3>장기 보유 시뮬레이션 · 누적 채굴 자산의 평가금액</h3>
-    <div class="card-sub">내 Mac mini(M4, 실측 1,075 H/s · 2스레드 80% 제한 · 현재 운영 설정)로 매일 채굴, 코인을 전혀 매도하지 않고 보유 — 월간 가격 성장률 시나리오별 24개월 후 평가금액. 가격이 오르면 채굴 경쟁도 함께 늘어난다는 가정으로 <b>네트워크 해시레이트도 동일한 비율로 같이 성장</b>시켜 채굴 몫 감소를 반영했습니다. <b style="color:var(--accent-ink)">월 +3%</b> 선은 2024-01~2026-10 실제 월평균 상승률(약 3.6%)에 가장 근접해 현실적 기준선으로 강조했습니다.</div>
+    <div class="card-sub">내 Mac mini(M4, 실측 1,075 H/s · 2스레드 80% 제한 · 보수적 기준 설정)로 매일 채굴, 코인을 전혀 매도하지 않고 보유 — 월간 가격 성장률 시나리오별 24개월 후 평가금액. 가격이 오르면 채굴 경쟁도 함께 늘어난다는 가정으로 <b>네트워크 해시레이트도 동일한 비율로 같이 성장</b>시켜 채굴 몫 감소를 반영했습니다. <b style="color:var(--accent-ink)">월 +3%</b> 선은 2024-01~2026-10 실제 월평균 상승률(약 3.6%)에 가장 근접해 현실적 기준선으로 강조했습니다.</div>
 
     <svg class="chart-svg" viewBox="0 0 700 280" role="img" aria-label="월 성장률 -2%에서 +7%까지 6개 시나리오의 24개월 후 평가금액. 가장 현실적인 월 3% 선은 24개월 후 약 5만7천원">
       <g stroke="#D9DFD8" stroke-width="1">
@@ -671,7 +681,7 @@
     </div>
 
     <div class="table-foot-note">
-      가정: 실제 풀 연결 실측 1,075 H/s(2스레드, 80% 제한 — 현재 운영 중인 설정) 기준 일일 채굴량, SupportXMR 실제 수수료 0.6% 반영 × 24개월. 네트워크 해시레이트도 가격과 같은 비율로 매달 커진다고 가정해(가격이 오르면 채굴 경쟁자가 늘어나는 실제 동학) 내 몫이 서서히 줄어드는 효과를 반영했습니다. <b>이전 버전은 오프라인 벤치(4,148 H/s) 기준이라 월 +3% 24개월 후 값이 ₩219,547이었는데, 실제 풀 연결 조건으로 바꾸니 <span style="color:var(--critical)">₩57,128</span>로 약 1/4 수준으로 낮아졌습니다</b> — 실측의 중요성을 보여주는 대목입니다. 코인은 매도하지 않고 전액 보유, 평가금액은 매월 말 시세로 마크투마켓한 값입니다. 전기요금은 미반영(총수익 기준)입니다. <b>월 +3%는 2024년 1월~2026년 10월 실제 월평균 상승률(약 3.6%/월)에 가장 근접해 현실적 기준선으로 선택</b>했고, 균형을 위해 하락(−2%)·정체(0%) 시나리오도 함께 표시했습니다. 투자 조언이 아닙니다.
+      가정: 실제 풀 연결 실측 1,075 H/s(2스레드, 80% 제한 — 보수적 기준 설정, 현재 운영은 10스레드) 기준 일일 채굴량, SupportXMR 실제 수수료 0.6% 반영 × 24개월. 네트워크 해시레이트도 가격과 같은 비율로 매달 커진다고 가정해(가격이 오르면 채굴 경쟁자가 늘어나는 실제 동학) 내 몫이 서서히 줄어드는 효과를 반영했습니다. <b>이전 버전은 오프라인 벤치(4,148 H/s) 기준이라 월 +3% 24개월 후 값이 ₩219,547이었는데, 실제 풀 연결 조건으로 바꾸니 <span style="color:var(--critical)">₩57,128</span>로 약 1/4 수준으로 낮아졌습니다</b> — 실측의 중요성을 보여주는 대목입니다. 코인은 매도하지 않고 전액 보유, 평가금액은 매월 말 시세로 마크투마켓한 값입니다. 전기요금은 미반영(총수익 기준)입니다. <b>월 +3%는 2024년 1월~2026년 10월 실제 월평균 상승률(약 3.6%/월)에 가장 근접해 현실적 기준선으로 선택</b>했고, 균형을 위해 하락(−2%)·정체(0%) 시나리오도 함께 표시했습니다. 투자 조언이 아닙니다.
     </div>
   </section>
 
@@ -679,7 +689,7 @@
   <section>
     <div class="section-head">
       <h2>채굴 실행 계획</h2>
-      <span class="section-note">상태 · 2026-10-06 기준 6단계 중 5단계 완료/가동</span>
+      <span class="section-note">상태 · 2026-12-06 기준 6단계 중 5단계 완료/가동</span>
     </div>
     <div class="plan-list">
       <div class="plan-step">
@@ -709,8 +719,8 @@
       <div class="plan-step">
         <div class="num">04</div>
         <div class="step-body">
-          <div class="step-title">실행 — 2스레드, nice 19, 80% 듀티사이클 제한</div>
-          <div class="step-desc">발열 우려로 전체 가동 대신 80%로 스로틀링하여 운영 중</div>
+          <div class="step-title">실행 — 10스레드, nice 19, 제한 없음</div>
+          <div class="step-desc">2026-10-06 1~2일 테스트로 시작해 계속 운영 중(두 달간 열압력 Nominal). 중복 실행되던 2스레드 채굴기는 12/06 정리. 자동 재시작 없음</div>
         </div>
         <div class="status-chip done">가동 중</div>
       </div>
@@ -718,7 +728,7 @@
         <div class="num">05</div>
         <div class="step-body">
           <div class="step-title">해시레이트·이상징후·온도 모니터링</div>
-          <div class="step-desc">해시레이트 급락·프로세스 중단·CPU 열압력(Nominal 이탈) 전부 감시 중 · 하루 3회 정기 리포트 발송</div>
+          <div class="step-desc">해시레이트 0·프로세스 중단·CPU 열압력(Nominal 이탈)을 1시간 주기로 감시 중 · 정기 리포트는 세션 종료로 중지</div>
         </div>
         <div class="status-chip done">가동 중</div>
       </div>
@@ -726,9 +736,9 @@
         <div class="num">06</div>
         <div class="step-body">
           <div class="step-title">최소 출금 기준 도달 시 정산</div>
-          <div class="step-desc">풀 잔고가 기준치를 넘으면 지갑으로 자동/수동 출금</div>
+          <div class="step-desc">SupportXMR 최소 0.1 XMR(변경 불가) 도달 시 지갑으로 자동 지급 · 현재 13.3% · 예상 2027-12말 ~ 2028-01</div>
         </div>
-        <div class="status-chip">대기 중</div>
+        <div class="status-chip">대기 중 · 13%</div>
       </div>
     </div>
   </section>
@@ -854,7 +864,7 @@
         <span class="check-tag">참고</span>
         <div class="check-body">
           <div class="check-title">이상징후 감시(해시레이트 급락·프로세스 중단) 가동 중</div>
-          <div class="check-desc">5분 주기로 자동 감시하며, 감지 시 카카오톡·이메일로 알림이 갑니다. CPU 열압력(과열) 감시도 사용자가 직접 설정한 범위 한정 sudo 권한으로 활성화되어 있습니다. 매일 09:03·15:05·21:06(KST)에는 정기 현황도 발송됩니다.</div>
+          <div class="check-desc">1시간 주기로 자동 감시해 로그에 기록합니다. CPU 열압력(과열) 감시도 사용자가 직접 설정한 범위 한정 sudo 권한으로 활성화되어 있습니다. 카카오톡·이메일 알림과 정기 현황 발송은 Claude 세션이 살아 있을 때만 동작하며, 현재는 중지 상태입니다.</div>
         </div>
       </div>
     </div>
@@ -862,7 +872,7 @@
 
   <footer>
     <div class="disclaimer">
-      본 대시보드는 2026년 10월 7일 기준 공개 자료와 내 Mac mini(M4)에서 실제 SupportXMR 풀에 연결해 측정한 실측값을 바탕으로 작성한 취미용 분석이며 투자 조언이 아닙니다. 암호화폐 가격·해시레이트·전기요금·채굴 풀 조건은 수시로 변동하므로 실제 수치와 차이가 있을 수 있습니다. 채굴·거래소 이용 시 관련 법규 및 세무 신고 의무를 직접 확인하세요.
+      본 대시보드는 2026년 12월 6일 기준 공개 자료와 내 Mac mini(M4)에서 실제 SupportXMR 풀에 연결해 측정한 실측값을 바탕으로 작성한 취미용 분석이며 투자 조언이 아닙니다. 암호화폐 가격·해시레이트·전기요금·채굴 풀 조건은 수시로 변동하므로 실제 수치와 차이가 있을 수 있습니다. 채굴·거래소 이용 시 관련 법규 및 세무 신고 의무를 직접 확인하세요.
     </div>
     <div class="sources">
       SOURCES —
